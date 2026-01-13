@@ -39,14 +39,79 @@
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">Pure Organic Honey</h1>
-            <p class="hero-subtitle">100% Natural, Raw & Unprocessed</p>
-            <p class="hero-description">Discover the golden goodness of nature's sweetest gift</p>
-            <a href="products.html">
-                <button class="cta-btn">Shop Now</button>
-            </a>
+    <section class="hero-carousel">
+        <div class="carousel-slides">
+            <div class="carousel-slide active" style="background-image: url('images/15.jpg');">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-content">
+                    <span class="carousel-badge best">Best Seller</span>
+                    <h1 class="carousel-title">Pure Organic Honey</h1>
+                    <h2 class="carousel-subtitle">From Nature to You</h2>
+                    <p class="carousel-desc">100% Natural, Lab-Tested, and Certified Organic Honey. No additives, no preservatives - just pure goodness from the hive.</p>
+                    <div class="carousel-features">
+                        <div class="carousel-feature"><i class="fas fa-check-circle"></i> 100% Pure & Natural</div>
+                        <div class="carousel-feature"><i class="fas fa-certificate"></i> FSSAI Certified</div>
+                        <div class="carousel-feature"><i class="fas fa-leaf"></i> Pesticide Free</div>
+                        <div class="carousel-feature"><i class="fas fa-bolt"></i> Rich in Antioxidants</div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('images/14.jpg');">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-content">
+                    <span class="carousel-badge premium">Premium</span>
+                    <h1 class="carousel-title">Pure Forest Honey</h1>
+                    <h2 class="carousel-subtitle">Wild & Natural</h2>
+                    <p class="carousel-desc">Collected from deep forest hives, rich in natural enzymes and minerals. Experience the authentic taste of wilderness.</p>
+                    <div class="carousel-features">
+                        <div class="carousel-feature"><i class="fas fa-tree"></i> Wild Forest Source</div>
+                        <div class="carousel-feature"><i class="fas fa-vial"></i> High Enzyme Content</div>
+                        <div class="carousel-feature"><i class="fas fa-mountain"></i> Dark & Rich Flavor</div>
+                        <div class="carousel-feature"><i class="fas fa-gem"></i> Natural Minerals</div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('images/13.jpg');">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-content">
+                    <span class="carousel-badge best">Best Seller</span>
+                    <h1 class="carousel-title">Mountain Honey</h1>
+                    <h2 class="carousel-subtitle">High Altitude Goodness</h2>
+                    <p class="carousel-desc">Harvested from the pristine mountains, this honey is rich in minerals and has a unique floral taste.</p>
+                    <div class="carousel-features">
+                        <div class="carousel-feature"><i class="fas fa-mountain"></i> Mountain Source</div>
+                        <div class="carousel-feature"><i class="fas fa-star"></i> Unique Floral Taste</div>
+                        <div class="carousel-feature"><i class="fas fa-seedling"></i> Raw & Unfiltered</div>
+                        <div class="carousel-feature"><i class="fas fa-globe"></i> Sustainably Sourced</div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-slide" style="background-image: url('images/12.jpg');">
+                <div class="carousel-overlay"></div>
+                <div class="carousel-content">
+                    <span class="carousel-badge premium">Premium</span>
+                    <h1 class="carousel-title">Floral Honey</h1>
+                    <h2 class="carousel-subtitle">Blossom Fresh</h2>
+                    <p class="carousel-desc">A sweet, aromatic honey made from a variety of wild blossoms. Perfect for your morning toast or tea.</p>
+                    <div class="carousel-features">
+                        <div class="carousel-feature"><i class="fas fa-flower"></i> Wild Blossoms</div>
+                        <div class="carousel-feature"><i class="fas fa-heart"></i> Aromatic & Sweet</div>
+                        <div class="carousel-feature"><i class="fas fa-sun"></i> Sun-Kissed Nectar</div>
+                        <div class="carousel-feature"><i class="fas fa-seedling"></i> Pure & Natural</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-btn prev" onclick="moveSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+        <button class="carousel-btn next" onclick="moveSlide(1)"><i class="fas fa-chevron-right"></i></button>
+        <!-- Feature Badges Row -->
+        <div class="carousel-feature-row">
+            <div class="carousel-feature-badge"><i class="fas fa-seedling"></i> Focused Bee Conservation</div>
+            <div class="carousel-feature-badge"><i class="fas fa-star"></i> 100% pure, no additives</div>
+            <div class="carousel-feature-badge"><i class="fas fa-fire"></i> No heating to cut corners</div>
+            <div class="carousel-feature-badge"><i class="fas fa-pagelines"></i> Gentle bee colony</div>
+            <div class="carousel-feature-badge"><i class="fas fa-leaf"></i> Sustainable Farming</div>
+            <div class="carousel-feature-badge"><i class="fas fa-bolt"></i> No processing for taste!</div>
         </div>
     </section>
 
@@ -55,13 +120,20 @@
         <div class="container">
             <h2 class="section-title">Our Premium Collection</h2>
             <p class="section-subtitle">Handpicked organic honey from the finest apiaries</p>
-            
+
+            <!-- Demo Images Row -->
+            <div class="demo-images-row">
+                <div class="demo-image-card"><img src="images/12.jpg" alt="Demo 1"></div>
+                <div class="demo-image-card"><img src="images/13.jpg" alt="Demo 2"></div>
+                <div class="demo-image-card"><img src="images/14.jpg" alt="Demo 3"></div>
+            </div>
+
             <div class="products-grid">
                 <!-- Product 1 -->
                 <div class="product-card" data-product="1">
                     <div class="product-badge">Bestseller</div>
                     <div class="product-image">
-                        <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?w=500&h=500&fit=crop" alt="Wildflower Honey">
+                        <img src="images/21.jpg" alt="Wildflower Honey">
                     </div>
                     <div class="product-info">
                         <h3 class="product-name">Wildflower Honey</h3>
@@ -90,7 +162,7 @@
                 <div class="product-card" data-product="2">
                     <div class="product-badge organic">Organic</div>
                     <div class="product-image">
-                        <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=500&h=500&fit=crop" alt="Acacia Honey">
+                        <img src="images/19.jpg" alt="Acacia Honey">
                     </div>
                     <div class="product-info">
                         <h3 class="product-name">Acacia Honey</h3>
@@ -147,7 +219,7 @@
                 <!-- Product 4 -->
                 <div class="product-card" data-product="4">
                     <div class="product-image">
-                        <img src="https://images.unsplash.com/photo-1600242770077-34bb8ead3d93?w=500&h=500&fit=crop" alt="Clover Honey">
+                        <img src="images/18.jpg" alt="Clover Honey">
                     </div>
                     <div class="product-info">
                         <h3 class="product-name">Clover Honey</h3>
@@ -176,7 +248,7 @@
                 <div class="product-card" data-product="5">
                     <div class="product-badge organic">Organic</div>
                     <div class="product-image">
-                        <img src="https://images.unsplash.com/photo-1619278755705-c0f80a5e455e?w=500&h=500&fit=crop" alt="Lavender Honey">
+                        <img src="images/17.jpg" alt="Lavender Honey">
                     </div>
                     <div class="product-info">
                         <h3 class="product-name">Lavender Honey</h3>
@@ -205,7 +277,7 @@
                 <div class="product-card" data-product="6">
                     <div class="product-badge">Value Pack</div>
                     <div class="product-image">
-                        <img src="https://images.unsplash.com/photo-1587049352841-5cbf5e566121?w=500&h=500&fit=crop" alt="Raw Honey Set">
+                        <img src="images/14.jpg" alt="Raw Honey Set">
                     </div>
                     <div class="product-info">
                         <h3 class="product-name">Raw Honey Set</h3>
@@ -359,5 +431,25 @@
     </div>
 
     <script src="script.js"></script>
+    <script>
+    // Simple Carousel Logic
+    let currentSlide = 0;
+    const slides = document.querySelectorAll('.carousel-slide');
+    function showSlide(idx) {
+        slides.forEach((slide, i) => {
+            slide.classList.toggle('active', i === idx);
+        });
+        currentSlide = idx;
+    }
+    function moveSlide(dir) {
+        let next = (currentSlide + dir + slides.length) % slides.length;
+        showSlide(next);
+    }
+    setInterval(() => moveSlide(1), 4000);
+    // Faster interval (2 seconds)
+    clearInterval(window.carouselInterval);
+    window.carouselInterval = setInterval(() => moveSlide(1), 2000);
+    </script>
 </body>
 </html>
+

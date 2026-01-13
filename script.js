@@ -75,7 +75,6 @@ setupLogout();
 // Initialize Product Page (Home and Products pages)
 function initProductPage() {
     const addToCartBtns = document.querySelectorAll('.add-to-cart-btn');
-    
     addToCartBtns.forEach(btn => {
         btn.addEventListener('click', (e) => {
             if (!currentUser) {
@@ -85,15 +84,88 @@ function initProductPage() {
                 }, 1500);
                 return;
             }
-            
             const id = btn.getAttribute('data-id');
             const name = btn.getAttribute('data-name');
             const price = parseFloat(btn.getAttribute('data-price'));
-            
             addToCart(id, name, price);
+            showCartNotification(`${name} added to cart!`);
         });
     });
+
+    // Buy Now modal logic
+    const buyNowBtns = document.querySelectorAll('.buy-now-btn');
+    buyNowBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const productCard = btn.closest('.product-card');
+            if (!productCard) return;
+            const img = productCard.querySelector('.product-image img').src;
+            const name = productCard.querySelector('.product-name').textContent;
+            const desc = productCard.querySelector('.product-description').textContent;
+            const price = productCard.querySelector('.product-price').textContent;
+            const id = btn.getAttribute('data-id');
+            showProductModal({ id, img, name, desc, price });
+        });
+    });
+    // Modal close logic
+    document.addEventListener('click', function(e) {
+        if (e.target.classList.contains('modal')) {
+            closeProductModal();
+        }
+        if (e.target.classList.contains('modal-close')) {
+            closeProductModal();
+        }
+    });
 }
+
+function showProductModal(product) {
+    const modal = document.getElementById('productModal');
+    const modalContent = document.getElementById('modalContent');
+    modalContent.innerHTML = `
+        <button class="modal-close">&times;</button>
+        <img src="${product.img}" alt="${product.name}" />
+        <h3>${product.name}</h3>
+        <p>${product.desc}</p>
+        <div class="modal-price">${product.price}</div>
+        <button class="add-to-cart-btn" data-id="${product.id}" data-name="${product.name}" data-price="${parseFloat(product.price.replace(/[^\d.]/g, ''))}">
+            <i class="fas fa-cart-plus"></i> Add to Cart
+        </button>
+    `;
+    modal.classList.add('show');
+    // Add event for modal's add to cart
+    const modalAddBtn = modalContent.querySelector('.add-to-cart-btn');
+    if (modalAddBtn) {
+        modalAddBtn.addEventListener('click', (e) => {
+            if (!currentUser) {
+                showErrorMessage('Please login to add items to cart');
+                setTimeout(() => {
+                    window.location.href = 'login.html';
+                }, 1500);
+                return;
+            }
+            const id = modalAddBtn.getAttribute('data-id');
+            const name = modalAddBtn.getAttribute('data-name');
+            const price = parseFloat(modalAddBtn.getAttribute('data-price'));
+            addToCart(id, name, price);
+            showCartNotification(`${name} added to cart!`);
+            closeProductModal();
+        });
+    }
+}
+
+function closeProductModal() {
+    const modal = document.getElementById('productModal');
+    modal.classList.remove('show');
+}
+
+function showCartNotification(message) {
+    const notif = document.getElementById('cartNotification');
+    notif.textContent = message;
+    notif.classList.add('show');
+    setTimeout(() => {
+        notif.classList.remove('show');
+    }, 1800);
+}
+
 
 // Add to Cart
 function addToCart(id, name, price) {

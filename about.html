@@ -40,7 +40,26 @@
 
     <!-- About Hero -->
     <section class="about-hero">
-        <div class="container">
+        <div class="hero-bottles-row">
+            <div class="hero-bottles-left">
+                <img src="images/12.jpg" alt="Honey Bottle" class="bottle-avatar" />
+                <img src="images/13.jpg" alt="Honey Bottle" class="bottle-avatar" />
+                <img src="images/14.jpg" alt="Honey Bottle" class="bottle-avatar" />
+            </div>
+            <div class="hero-bottles-right">
+                <img src="images/15.jpg" alt="Honey Bottle" class="bottle-avatar" />
+                <img src="images/16.jpg" alt="Honey Bottle" class="bottle-avatar" />
+                <img src="images/17.jpg" alt="Honey Bottle" class="bottle-avatar" />
+            </div>
+        </div>
+        <video class="hero-bg-video" autoplay loop muted playsinline>
+            <source src="images/vid.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="container hero-content">
+            <div class="hero-info-bold">
+                <span>100% Pure</span> | <span>Lab-Tested</span> | <span>Sustainably Sourced</span> | <span>Since 2010</span>
+            </div>
             <h1>About Pure Organic Honey</h1>
             <p>Bringing Nature's Sweetest Gift to Your Table Since 2010</p>
         </div>
@@ -48,11 +67,84 @@
 
     <!-- About Content -->
     <section class="about-content">
-        <div class="container">
-            <div class="about-story">
+        <div class="container about-story-flex">
+            <div class="about-story-text">
+                <span class="about-story-badge">Est. 2020</span>
                 <h2>Our Story</h2>
-                <p>Pure Organic Honey was founded with a simple mission: to provide families with the purest, most natural honey available. We partner with local beekeepers who share our commitment to sustainable, ethical beekeeping practices.</p>
-                <p>Every jar of our honey is a testament to the hard work of thousands of bees and the dedication of our beekeeping partners. We never heat, filter, or process our honey beyond what's necessary to bottle it, ensuring you receive all the natural enzymes, pollen, and nutrients that make raw honey so special.</p>
+                <p>Founded with a passion for <b>100% pure and organic honey</b>, we work directly with beekeepers from pristine forests and organic farms across 15 countries.</p>
+                <p>Every jar tells a story - from the <b>wild Himalayan forests</b> to the <b>lavender fields of France</b>, each honey variety captures the unique essence of its origin.</p>
+                <p>Our commitment goes beyond selling honey. We preserve traditional beekeeping practices, support local communities, and ensure the highest standards of <b>purity and sustainability</b>.</p>
+            </div>
+            <div class="about-story-img">
+                <img src="images/14.jpg" alt="Honey and flowers" />
+            </div>
+        </div>
+        <div class="about-story-stats">
+            <div class="about-stat">
+                <span class="about-stat-number">24+</span>
+                <span class="about-stat-label">Honey Varieties</span>
+            </div>
+            <div class="about-stat">
+                <span class="about-stat-number">15</span>
+                <span class="about-stat-label">Countries</span>
+            </div>
+            <div class="about-stat">
+                <span class="about-stat-number">10k+</span>
+                <span class="about-stat-label">Happy Customers</span>
+            </div>
+        </div>
+
+            <!-- Mission & Vision -->
+            <div class="about-mission-vision">
+                <div class="mission">
+                    <h2>Our Mission</h2>
+                    <p>To deliver the purest, healthiest honey while supporting sustainable beekeeping and protecting our planet’s pollinators.</p>
+                </div>
+                <div class="vision">
+                    <h2>Our Vision</h2>
+                    <p>To be a global leader in organic honey, inspiring healthy living and environmental stewardship in every community we serve.</p>
+                </div>
+            </div>
+
+            <!-- Meet the Team -->
+            <div class="about-team">
+                <h2>Meet the Team</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="images/image2.jpg" alt="Founder" />
+                        <h3>Harman Jot</h3>
+                        <p>Founder & Beekeeper</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/image3.jpg" alt="Head of Quality" />
+                        <h3>Simran Kaur</h3>
+                        <p>Head of Quality</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="images/image4.jpg" alt="Sustainability Lead" />
+                        <h3>Raj Singh</h3>
+                        <p>Sustainability Lead</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="about-testimonials">
+                <h2>What Our Customers Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial">
+                        <p>“The best honey I’ve ever tasted! I love knowing it’s pure and sustainably sourced.”</p>
+                        <span>- Priya S.</span>
+                    </div>
+                    <div class="testimonial">
+                        <p>“Fast delivery and amazing quality. I use it every day in my tea!”</p>
+                        <span>- Aman D.</span>
+                    </div>
+                    <div class="testimonial">
+                        <p>“Great for my family and the environment. Highly recommend!”</p>
+                        <span>- Neha M.</span>
+                    </div>
+                </div>
             </div>
 
             <div class="features-grid">
@@ -87,6 +179,15 @@
                     <p>Multiple awards for quality and sustainability</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="about-cta">
+        <div class="container">
+            <h2>Ready to Taste the Difference?</h2>
+            <p>Explore our range of pure, organic honey and bring nature’s best to your home.</p>
+            <a href="products.html" class="cta-btn">Shop Now</a>
         </div>
     </section>
 
@@ -125,5 +226,8 @@
     </footer>
 
     <script src="script.js"></script>
+    <script>
+    // No background image slideshow, video background is used
+    </script>
 </body>
 </html>
