@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Pure Organic Honey</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-honey-pot"></i>
+                <span>Pure Honey</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="cart.html" class="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button id="loginBtn" class="login-btn">
+                    <i class="fas fa-user"></i>
+                    <span>Login</span>
+                </button>
+                <button id="logoutBtn" class="logout-btn" style="display: none;">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Products Section -->
+    <section class="products-section">
+        <div class="container">
+            <h2 class="section-title">Our Premium Collection</h2>
+            <p class="section-subtitle">Handpicked organic honey from the finest apiaries</p>
+            
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-product="1">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?w=500&h=500&fit=crop" alt="Wildflower Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wildflower Honey</h3>
+                        <p class="product-description">A delicate blend from wildflowers, perfect for tea and toast</p>
+                        <div class="product-details">
+                            <span class="product-weight">500g</span>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(124)</span>
+                            </div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$24.99</span>
+                            <button class="add-to-cart-btn" data-id="1" data-name="Wildflower Honey" data-price="24.99">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-product="2">
+                    <div class="product-badge organic">Organic</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=500&h=500&fit=crop" alt="Acacia Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Acacia Honey</h3>
+                        <p class="product-description">Light and mild, stays liquid longer with a pure sweet taste</p>
+                        <div class="product-details">
+                            <span class="product-weight">750g</span>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(98)</span>
+                            </div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$32.99</span>
+                            <button class="add-to-cart-btn" data-id="2" data-name="Acacia Honey" data-price="32.99">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-product="3">
+                    <div class="product-badge new">New</div>
+                    <div class="product-image">
+                        <img src="images/manuka-honey.jpg" alt="Manuka Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Manuka Honey</h3>
+                        <p class="product-description">Premium grade with unique antibacterial properties</p>
+                        <div class="product-details">
+                            <span class="product-weight">250g</span>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(87)</span>
+                            </div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$49.99</span>
+                            <button class="add-to-cart-btn" data-id="3" data-name="Manuka Honey" data-price="49.99">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-product="4">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1600242770077-34bb8ead3d93?w=500&h=500&fit=crop" alt="Clover Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Clover Honey</h3>
+                        <p class="product-description">Classic sweet taste, perfect for baking and cooking</p>
+                        <div class="product-details">
+                            <span class="product-weight">1kg</span>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <span>(156)</span>
+                            </div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$28.99</span>
+                            <button class="add-to-cart-btn" data-id="4" data-name="Clover Honey" data-price="28.99">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-product="5">
+                    <div class="product-badge organic">Organic</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1619278755705-c0f80a5e455e?w=500&h=500&fit=crop" alt="Lavender Honey">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Lavender Honey</h3>
+                        <p class="product-description">Floral and aromatic, a gourmet's delight</p>
+                        <div class="product-details">
+                            <span class="product-weight">500g</span>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(73)</span>
+                            </div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$35.99</span>
+                            <button class="add-to-cart-btn" data-id="5" data-name="Lavender Honey" data-price="35.99">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-product="6">
+                    <div class="product-badge">Value Pack</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587049352841-5cbf5e566121?w=500&h=500&fit=crop" alt="Raw Honey Set">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Raw Honey Set</h3>
+                        <p class="product-description">Assorted 3-pack sampler of our finest varieties</p>
+                        <div class="product-details">
+                            <span class="product-weight">3x350g</span>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(201)</span>
+                            </div>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$59.99</span>
+                            <button class="add-to-cart-btn" data-id="6" data-name="Raw Honey Set" data-price="59.99">
+                                <i class="fas fa-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Pure Organic Honey. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
